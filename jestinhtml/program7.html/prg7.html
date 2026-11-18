@@ -1,0 +1,28 @@
+<html>
+<head>
+<title>Program 7</title>
+<style>
+button{
+width:250px; height:250px; font-size:50px; position:fixed;top:30%;left:40%;
+}
+h1{
+position:fixed;top:60%; right:42%;
+}
+</style>
+</head>
+<body>
+<center>
+<h1>To change Bgcolor</h1>
+<button onclick="background()";>Click Me</button>
+</center>
+<script>
+function background()
+{
+var r=Math.floor(Math.random()*256);
+var g=Math.floor(Math.random()*256);
+var b=Math.floor(Math.random()*256);
+document.body.style.backgroundColor="rgb("+r+","+g+","+b+")";
+}
+</script>
+</body>
+</html>
